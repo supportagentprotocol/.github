@@ -22,6 +22,7 @@
 | [`conformance`](https://github.com/supportagentprotocol/conformance) | Zero-dependency `osap-verify` CLI, live control-plane/agent adversarial suite, and reusable GitHub Action. |
 | [`python-sdk`](https://github.com/supportagentprotocol/python-sdk) | Apache-2.0 Python SDK (`OSAPClient`), drop-in kill-switch sidecar, 60-second runnable split-brain demo, and 5-minute MCP zero-code guide. |
 | [`typescript-sdk`](https://github.com/supportagentprotocol/typescript-sdk) | Zero-dependency TypeScript / Node.js 20+ SDK (`@supportagentprotocol/sdk`) with cross-language SHA-256 fingerprint parity. |
+| [`examples`](https://github.com/supportagentprotocol/examples) | 5 runnable, zero-dependency samples: **Microsoft Foundry**, **LangGraph**, **AWS Bedrock**, **3rd-Party Webhook Sidecar**, and a **Live Python + Node.js Split-Brain Sandbox**. |
 | [`cloud-policies`](https://github.com/supportagentprotocol/cloud-policies) | Ready-to-deploy **Azure Policy**, **AWS SCP**, and **GCP IAM Deny Policy** ("Zero Direct Cloud Write") guardrails + 1-page CISO RFP Addendum. |
 
 ---
