@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Support Agent Protocol">
+  <rect width="256" height="256" rx="48" fill="#ffffff"/>
+  <g fill="none" stroke="#111827" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 36 L204 68 V126 C204 176 169 208 128 222 C87 208 52 176 52 126 V68 Z"/>
+    <path d="M158 94 C158 80 144 74 128 74 C109 74 96 84 96 98 C96 113 110 118 128 123 C147 128 160 135 160 151 C160 166 146 176 128 176 C110 176 96 168 96 154"/>
+  </g>
+</svg>
