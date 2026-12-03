@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/supportagentprotocol/specification/blob/main/spec/OSAP-v1.0.md"><img src="https://img.shields.io/badge/spec-OSAP%20v1.0-111827?style=flat-square" alt="Spec v1.0" /></a>
-  <a href="https://github.com/supportagentprotocol/specification/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-52525b?style=flat-square" alt="Apache 2.0" /></a>
-  <a href="https://github.com/supportagentprotocol/conformance"><img src="https://img.shields.io/badge/conformance-Level%201%20%7C%202%20%7C%203-111827?style=flat-square" alt="Conformance" /></a>
-  <a href="https://github.com/supportagentprotocol/examples"><img src="https://img.shields.io/badge/examples-Python%20%2B%20Node.js-52525b?style=flat-square" alt="Examples" /></a>
+  <a href="https://github.com/supportagentprotocol/specification/blob/main/spec/OSAP-v1.0.md"><img src="https://img.shields.io/badge/Spec-OSAP%20v1.0-2563eb?style=flat" alt="Spec v1.0" /></a>
+  <a href="https://github.com/supportagentprotocol/specification/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-475569?style=flat" alt="Apache 2.0" /></a>
+  <a href="https://github.com/supportagentprotocol/conformance"><img src="https://img.shields.io/badge/Conformance-Level%201%20%7C%202%20%7C%203-059669?style=flat" alt="Conformance" /></a>
+  <a href="https://github.com/supportagentprotocol/examples"><img src="https://img.shields.io/badge/Examples-Python%20%2B%20Node.js-4f46e5?style=flat" alt="Examples" /></a>
 </p>
 
 ---

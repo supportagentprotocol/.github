@@ -6,34 +6,34 @@
   <text x="36" y="58" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">How OSAP layers over MCP, A2A, and Workload Identity</text>
   <line x1="36" y1="74" x2="884" y2="74" stroke="#e4e4e7" stroke-width="1"/>
 
-  <!-- Layer 4: OSAP (solid charcoal editorial highlight, zero gradients) -->
-  <rect x="36" y="92" width="848" height="72" rx="6" fill="#111827"/>
+  <!-- Layer 4: OSAP (clean editorial cobalt blue, zero gradients) -->
+  <rect x="36" y="92" width="848" height="72" rx="6" fill="#1d4ed8"/>
   <text x="56" y="118" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">OSAP v1.0 — Safe Actuation, Fencing &amp; Incident Continuity</text>
-  <text x="864" y="118" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PRODUCTION CONTROL LAYER</text>
-  <text x="56" y="144" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">osap.action.propose · fence_version · 403 CONTAINED · Continuity Capsule · Trust Receipt</text>
+  <text x="864" y="118" text-anchor="end" fill="#bfdbfe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">PRODUCTION CONTROL LAYER</text>
+  <text x="56" y="144" fill="#dbeafe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">osap.action.propose · fence_version · 403 CONTAINED · Continuity Capsule · Trust Receipt</text>
 
   <!-- Connector ticks -->
-  <line x1="242" y1="164" x2="242" y2="178" stroke="#a1a1aa" stroke-width="1.25"/>
-  <line x1="678" y1="164" x2="678" y2="178" stroke="#a1a1aa" stroke-width="1.25"/>
+  <line x1="242" y1="164" x2="242" y2="178" stroke="#94a3b8" stroke-width="1.25"/>
+  <line x1="678" y1="164" x2="678" y2="178" stroke="#94a3b8" stroke-width="1.25"/>
 
   <!-- Layer 3: A2A & MCP side-by-side -->
-  <rect x="36" y="178" width="416" height="58" rx="6" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
-  <text x="56" y="202" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">A2A v1.0</text>
-  <text x="434" y="202" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">AGENT ↔ AGENT</text>
-  <text x="56" y="222" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Discovery, Agent Cards, and task messaging</text>
+  <rect x="36" y="178" width="416" height="58" rx="6" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+  <text x="56" y="202" fill="#1e1b4b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">A2A v1.0</text>
+  <text x="434" y="202" text-anchor="end" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">AGENT ↔ AGENT</text>
+  <text x="56" y="222" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Discovery, Agent Cards, and task messaging</text>
 
-  <rect x="468" y="178" width="416" height="58" rx="6" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
-  <text x="488" y="202" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">MCP (Model Context Protocol)</text>
-  <text x="866" y="202" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">AGENT → TOOL</text>
-  <text x="488" y="222" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Structured tool invocation and context access</text>
+  <rect x="468" y="178" width="416" height="58" rx="6" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="488" y="202" fill="#064e3b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">MCP (Model Context Protocol)</text>
+  <text x="866" y="202" text-anchor="end" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">AGENT → TOOL</text>
+  <text x="488" y="222" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Structured tool invocation and context access</text>
 
   <!-- Connector ticks -->
-  <line x1="242" y1="236" x2="242" y2="250" stroke="#a1a1aa" stroke-width="1.25"/>
-  <line x1="678" y1="236" x2="678" y2="250" stroke="#a1a1aa" stroke-width="1.25"/>
+  <line x1="242" y1="236" x2="242" y2="250" stroke="#94a3b8" stroke-width="1.25"/>
+  <line x1="678" y1="236" x2="678" y2="250" stroke="#94a3b8" stroke-width="1.25"/>
 
   <!-- Layer 1: Identity & IAM -->
-  <rect x="36" y="250" width="848" height="58" rx="6" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="1"/>
-  <text x="56" y="274" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Workload Identity &amp; Preventive Cloud IAM</text>
-  <text x="864" y="274" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">FOUNDATION</text>
-  <text x="56" y="294" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Entra FIC / MI · AWS STS WebIdentity · GCP WIF · SPIFFE · Azure Policy &amp; AWS SCP (Zero Direct Cloud Write)</text>
+  <rect x="36" y="250" width="848" height="58" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+  <text x="56" y="274" fill="#78350f" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Workload Identity &amp; Preventive Cloud IAM</text>
+  <text x="864" y="274" text-anchor="end" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">FOUNDATION</text>
+  <text x="56" y="294" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Entra FIC / MI · AWS STS WebIdentity · GCP WIF · SPIFFE · Azure Policy &amp; AWS SCP (Zero Direct Cloud Write)</text>
 </svg>

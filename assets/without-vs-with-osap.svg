@@ -48,37 +48,37 @@
   <text x="40" y="394" fill="#52525b" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">— Acting LLM grades its own fix; no rollback proof</text>
 
   <!-- RIGHT: WITH OSAP -->
-  <text x="488" y="102" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">B · WITH OSAP v1.0 (PROPOSE-ONLY + FENCED)</text>
+  <text x="488" y="102" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">B · WITH OSAP v1.0 (PROPOSE-ONLY + FENCED)</text>
 
-  <rect x="488" y="118" width="124" height="44" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
-  <text x="550" y="137" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Cloud SRE</text>
-  <text x="550" y="152" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10">Read / Propose</text>
+  <rect x="488" y="118" width="124" height="44" rx="5" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="550" y="137" text-anchor="middle" fill="#1e3a8a" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Cloud SRE</text>
+  <text x="550" y="152" text-anchor="middle" fill="#2563eb" font-family="ui-monospace, monospace" font-size="10">Read / Propose</text>
 
-  <rect x="624" y="118" width="124" height="44" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
-  <text x="686" y="137" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">3rd-Party SRE</text>
-  <text x="686" y="152" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10">Per-Agent Auth</text>
+  <rect x="624" y="118" width="124" height="44" rx="5" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="686" y="137" text-anchor="middle" fill="#1e3a8a" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">3rd-Party SRE</text>
+  <text x="686" y="152" text-anchor="middle" fill="#2563eb" font-family="ui-monospace, monospace" font-size="10">Per-Agent Auth</text>
 
-  <rect x="760" y="118" width="124" height="44" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
-  <text x="822" y="137" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Internal Bot</text>
-  <text x="822" y="152" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10">Zero Write IAM</text>
+  <rect x="760" y="118" width="124" height="44" rx="5" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="822" y="137" text-anchor="middle" fill="#1e3a8a" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Internal Bot</text>
+  <text x="822" y="152" text-anchor="middle" fill="#2563eb" font-family="ui-monospace, monospace" font-size="10">Zero Write IAM</text>
 
   <!-- Clean orthogonal bus -->
-  <path d="M 550 162 V 176 H 822 V 162 M 686 162 V 192" fill="none" stroke="#3f3f46" stroke-width="1.3" marker-end="url(#arrDark)"/>
+  <path d="M 550 162 V 176 H 822 V 162 M 686 162 V 192" fill="none" stroke="#2563eb" stroke-width="1.35" marker-end="url(#arrDark)"/>
 
   <!-- Control Plane -->
-  <rect x="488" y="196" width="396" height="58" rx="5" fill="#111827"/>
+  <rect x="488" y="196" width="396" height="58" rx="5" fill="#1d4ed8"/>
   <text x="686" y="219" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">OSAP Control Plane</text>
-  <text x="686" y="239" text-anchor="middle" fill="#d4d4d8" font-family="ui-monospace, monospace" font-size="10.5">fence_version Lock · PII DLP · Injection Guard · Step-Up OBO</text>
+  <text x="686" y="239" text-anchor="middle" fill="#dbeafe" font-family="ui-monospace, monospace" font-size="10.5">fence_version Lock · PII DLP · Injection Guard · Step-Up OBO</text>
 
-  <line x1="686" y1="254" x2="686" y2="274" stroke="#3f3f46" stroke-width="1.3" marker-end="url(#arrDark)"/>
+  <line x1="686" y1="254" x2="686" y2="274" stroke="#059669" stroke-width="1.35" marker-end="url(#arrDark)"/>
 
   <!-- Pull Runner -->
-  <rect x="488" y="278" width="396" height="52" rx="5" fill="#f4f4f5" stroke="#111827" stroke-width="1.2"/>
-  <text x="686" y="300" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Customer-Hosted Pull Runner (0 Inbound Ports)</text>
-  <text x="686" y="318" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10.5">verifies fence_version + OBO · rollback_token · verify</text>
+  <rect x="488" y="278" width="396" height="52" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+  <text x="686" y="300" text-anchor="middle" fill="#065f46" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Customer-Hosted Pull Runner (0 Inbound Ports)</text>
+  <text x="686" y="318" text-anchor="middle" fill="#047857" font-family="ui-monospace, monospace" font-size="10.5">verifies fence_version + OBO · rollback_token · verify</text>
 
   <!-- Right notes -->
-  <text x="492" y="354" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  Zero Direct Cloud Write enforced by Azure Policy / AWS SCP</text>
-  <text x="492" y="376" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  409 LOCK_CONFLICT &amp; STALE_FENCE prevent collisions</text>
-  <text x="492" y="398" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  &lt;1s Kill-Switch + Continuity Capsule + SHA-256 Trust Receipt</text>
+  <text x="492" y="354" fill="#065f46" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  Zero Direct Cloud Write enforced by Azure Policy / AWS SCP</text>
+  <text x="492" y="376" fill="#065f46" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  409 LOCK_CONFLICT &amp; STALE_FENCE prevent collisions</text>
+  <text x="492" y="398" fill="#065f46" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  &lt;1s Kill-Switch + Continuity Capsule + SHA-256 Trust Receipt</text>
 </svg>
