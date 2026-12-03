@@ -18,10 +18,11 @@
 
 | Repository | Purpose |
 |---|---|
-| [`specification`](https://github.com/supportagentprotocol/specification) | Normative **OSAP v1.0** specification, Draft 2020-12 JSON Schemas, and docs site (`supportagentprotocol.io`). |
-| [`conformance`](https://github.com/supportagentprotocol/conformance) | Zero-dependency `osap-verify` CLI, adversarial Level 1/2/3 test suite, and reusable GitHub Action. |
-| [`python-sdk`](https://github.com/supportagentprotocol/python-sdk) | Apache-2.0 Python SDK, drop-in sidecar shim (`/.well-known/support-agent.json` + `<1s` kill-switch), and 5-minute MCP zero-code guide. |
-| [`cloud-policies`](https://github.com/supportagentprotocol/cloud-policies) | Ready-to-deploy **Azure Policy**, **AWS SCP**, and **GCP Org Policy** ("Zero Direct Cloud Write") guardrails + 1-page CISO RFP Addendum. |
+| [`specification`](https://github.com/supportagentprotocol/specification) | Normative **OSAP v1.0** specification, OpenAPI 3.1, MCP tool definitions, Draft 2020-12 JSON Schemas, and docs site (`supportagentprotocol.io`). |
+| [`conformance`](https://github.com/supportagentprotocol/conformance) | Zero-dependency `osap-verify` CLI, live control-plane/agent adversarial suite, and reusable GitHub Action. |
+| [`python-sdk`](https://github.com/supportagentprotocol/python-sdk) | Apache-2.0 Python SDK (`OSAPClient`), drop-in kill-switch sidecar, 60-second runnable split-brain demo, and 5-minute MCP zero-code guide. |
+| [`typescript-sdk`](https://github.com/supportagentprotocol/typescript-sdk) | Zero-dependency TypeScript / Node.js 20+ SDK (`@supportagentprotocol/sdk`) with cross-language SHA-256 fingerprint parity. |
+| [`cloud-policies`](https://github.com/supportagentprotocol/cloud-policies) | Ready-to-deploy **Azure Policy**, **AWS SCP**, and **GCP IAM Deny Policy** ("Zero Direct Cloud Write") guardrails + 1-page CISO RFP Addendum. |
 
 ---
 
