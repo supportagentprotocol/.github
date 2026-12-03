@@ -1,80 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Without OSAP versus With OSAP v1.0 Comparison">
-  <rect width="960" height="440" rx="18" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="Figure 2: Direct-Write Multi-Agent Operations vs OSAP v1.0">
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#3f3f46"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
 
-  <!-- Left Panel: Without OSAP -->
-  <rect x="24" y="24" width="444" height="392" rx="14" fill="#18121e" stroke="#7f1d1d" stroke-width="1.5"/>
-  <rect x="44" y="42" width="134" height="24" rx="12" fill="#7f1d1d"/>
-  <text x="111" y="58" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">WITHOUT OSAP</text>
-  <text x="44" y="92" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Ungoverned Multi-Agent Chaos</text>
+  <rect width="920" height="430" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="32" y="32" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.08em">FIG. 2 · ARCHITECTURAL COMPARISON</text>
+  <text x="32" y="55" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600">Direct-Write Agents vs. OSAP Fenced Control Plane</text>
+  <line x1="32" y1="70" x2="888" y2="70" stroke="#e4e4e7" stroke-width="1"/>
 
-  <!-- 3 Agents Left -->
-  <rect x="44" y="114" width="122" height="52" rx="8" fill="#271b2e" stroke="#ef4444" stroke-width="1"/>
-  <text x="105" y="136" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Cloud SRE Bot</text>
-  <text x="105" y="153" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.5">Direct Contributor</text>
+  <!-- Vertical divider -->
+  <line x1="460" y1="86" x2="460" y2="404" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="4,4"/>
 
-  <rect x="184" y="114" width="122" height="52" rx="8" fill="#271b2e" stroke="#ef4444" stroke-width="1"/>
-  <text x="245" y="136" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">3rd-Party AI SRE</text>
-  <text x="245" y="153" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.5">Shared API Key</text>
+  <!-- LEFT: WITHOUT OSAP -->
+  <text x="36" y="102" fill="#991b1b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">A · WITHOUT OSAP (DIRECT CLOUD WRITE)</text>
 
-  <rect x="324" y="114" width="124" height="52" rx="8" fill="#271b2e" stroke="#ef4444" stroke-width="1"/>
-  <text x="386" y="136" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Internal Script</text>
-  <text x="386" y="153" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.5">Raw CLI / Shell</text>
+  <rect x="36" y="118" width="124" height="48" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
+  <text x="98" y="139" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Cloud SRE</text>
+  <text x="98" y="155" text-anchor="middle" fill="#71717a" font-family="ui-monospace, monospace" font-size="10">Contributor</text>
 
-  <!-- Colliding arrows -->
-  <line x1="105" y1="166" x2="210" y2="222" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
-  <line x1="245" y1="166" x2="245" y2="222" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
-  <line x1="386" y1="166" x2="280" y2="222" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
+  <rect x="172" y="118" width="124" height="48" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
+  <text x="234" y="139" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">3rd-Party SRE</text>
+  <text x="234" y="155" text-anchor="middle" fill="#71717a" font-family="ui-monospace, monospace" font-size="10">Shared Key</text>
 
-  <rect x="120" y="222" width="250" height="56" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
-  <text x="245" y="246" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="800">SPLIT-BRAIN OUTAGE</text>
-  <text x="245" y="264" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="11">Restart + Scale + Traffic Shift Collide</text>
+  <rect x="308" y="118" width="124" height="48" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
+  <text x="370" y="139" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Internal Bot</text>
+  <text x="370" y="155" text-anchor="middle" fill="#71717a" font-family="ui-monospace, monospace" font-size="10">Raw CLI</text>
 
-  <!-- Pain points -->
-  <text x="48" y="306" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Standing prod write credentials on every agent</text>
-  <text x="48" y="328" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  No fencing — authorized agents overwrite each other</text>
-  <text x="48" y="350" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Activity Logs show bot SPN — not the human approver</text>
-  <text x="48" y="372" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Unredacted PII egress &amp; indirect prompt injection risk</text>
-  <text x="48" y="394" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Agent grades its own fix — zero rollback proof</text>
+  <!-- Orthogonal colliding paths -->
+  <path d="M 98 166 V 192 H 214 V 214" fill="none" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrRed)"/>
+  <path d="M 234 166 V 214" fill="none" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrRed)"/>
+  <path d="M 370 166 V 192 H 254 V 214" fill="none" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrRed)"/>
 
-  <!-- Right Panel: With OSAP -->
-  <rect x="492" y="24" width="444" height="392" rx="14" fill="#0d1b2a" stroke="#0284c7" stroke-width="1.5"/>
-  <rect x="512" y="42" width="134" height="24" rx="12" fill="#0369a1"/>
-  <text x="579" y="58" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">WITH OSAP v1.0</text>
-  <text x="512" y="92" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Fenced, Zero-Direct-Write Ops</text>
+  <rect x="76" y="218" width="316" height="58" rx="5" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="234" y="242" text-anchor="middle" fill="#991b1b" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">Production Workload (Split-Brain)</text>
+  <text x="234" y="261" text-anchor="middle" fill="#7f1d1d" font-family="ui-monospace, monospace" font-size="10.5">concurrent restart + scale + traffic shift</text>
 
-  <!-- 3 Agents Right -->
-  <rect x="512" y="114" width="122" height="46" rx="8" fill="#13293d" stroke="#38bdf8" stroke-width="1"/>
-  <text x="573" y="134" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Cloud SRE</text>
-  <text x="573" y="149" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="10">Read / Propose Only</text>
+  <!-- Left notes -->
+  <text x="40" y="306" fill="#52525b" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">— Standing write credentials spread across agents</text>
+  <text x="40" y="328" fill="#52525b" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">— No fencing; authorized agents overwrite each other</text>
+  <text x="40" y="350" fill="#52525b" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">— Cloud logs record bot SPN, not human approver</text>
+  <text x="40" y="372" fill="#52525b" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">— Unredacted PII egress and raw shell escalation risk</text>
+  <text x="40" y="394" fill="#52525b" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">— Acting LLM grades its own fix; no rollback proof</text>
 
-  <rect x="652" y="114" width="122" height="46" rx="8" fill="#13293d" stroke="#38bdf8" stroke-width="1"/>
-  <text x="713" y="134" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">3rd-Party AI SRE</text>
-  <text x="713" y="149" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="10">Per-Agent OIDC/HMAC</text>
+  <!-- RIGHT: WITH OSAP -->
+  <text x="488" y="102" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">B · WITH OSAP v1.0 (PROPOSE-ONLY + FENCED)</text>
 
-  <rect x="792" y="114" width="124" height="46" rx="8" fill="#13293d" stroke="#38bdf8" stroke-width="1"/>
-  <text x="854" y="134" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Internal Agent</text>
-  <text x="854" y="149" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="10">Zero Prod Write</text>
+  <rect x="488" y="118" width="124" height="44" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
+  <text x="550" y="137" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Cloud SRE</text>
+  <text x="550" y="152" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10">Read / Propose</text>
 
-  <!-- Converging arrows -->
-  <line x1="573" y1="160" x2="670" y2="188" stroke="#38bdf8" stroke-width="2"/>
-  <line x1="713" y1="160" x2="713" y2="188" stroke="#38bdf8" stroke-width="2"/>
-  <line x1="854" y1="160" x2="756" y2="188" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="624" y="118" width="124" height="44" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
+  <text x="686" y="137" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">3rd-Party SRE</text>
+  <text x="686" y="152" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10">Per-Agent Auth</text>
+
+  <rect x="760" y="118" width="124" height="44" rx="5" fill="#fafafa" stroke="#d4d4d8" stroke-width="1"/>
+  <text x="822" y="137" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Internal Bot</text>
+  <text x="822" y="152" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10">Zero Write IAM</text>
+
+  <!-- Clean orthogonal bus -->
+  <path d="M 550 162 V 176 H 822 V 162 M 686 162 V 192" fill="none" stroke="#3f3f46" stroke-width="1.3" marker-end="url(#arrDark)"/>
 
   <!-- Control Plane -->
-  <rect x="512" y="188" width="404" height="58" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.4"/>
-  <text x="714" y="211" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="800">OSAP Control Plane (e.g., CaseZero)</text>
-  <text x="714" y="231" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="11">Single-Writer Lock (fence_version) · PII DLP · Injection Guard · Step-Up OBO</text>
+  <rect x="488" y="196" width="396" height="58" rx="5" fill="#111827"/>
+  <text x="686" y="219" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">OSAP Control Plane</text>
+  <text x="686" y="239" text-anchor="middle" fill="#d4d4d8" font-family="ui-monospace, monospace" font-size="10.5">fence_version Lock · PII DLP · Injection Guard · Step-Up OBO</text>
 
-  <line x1="714" y1="246" x2="714" y2="268" stroke="#34d399" stroke-width="2"/>
+  <line x1="686" y1="254" x2="686" y2="274" stroke="#3f3f46" stroke-width="1.3" marker-end="url(#arrDark)"/>
 
   <!-- Pull Runner -->
-  <rect x="512" y="268" width="404" height="46" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="1.3"/>
-  <text x="714" y="288" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">Customer-Hosted Pull Runner (0 Inbound Ports)</text>
-  <text x="714" y="304" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, sans-serif" font-size="10.5">Verifies fence_version + OBO · Captures rollback_token · Independent Verify</text>
+  <rect x="488" y="278" width="396" height="52" rx="5" fill="#f4f4f5" stroke="#111827" stroke-width="1.2"/>
+  <text x="686" y="300" text-anchor="middle" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">Customer-Hosted Pull Runner (0 Inbound Ports)</text>
+  <text x="686" y="318" text-anchor="middle" fill="#52525b" font-family="ui-monospace, monospace" font-size="10.5">verifies fence_version + OBO · rollback_token · verify</text>
 
-  <!-- Benefits -->
-  <text x="516" y="338" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  Zero Direct Cloud Write — Azure Policy / AWS SCP enforced</text>
-  <text x="516" y="360" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  409 LOCK_CONFLICT &amp; 409 STALE_FENCE eliminate split-brain</text>
-  <text x="516" y="382" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  &lt;1s Kill-Switch + Continuity Capsule BCDR handoff</text>
-  <text x="516" y="404" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  Signed SHA-256 CISO Trust Receipt for every incident</text>
+  <!-- Right notes -->
+  <text x="492" y="354" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  Zero Direct Cloud Write enforced by Azure Policy / AWS SCP</text>
+  <text x="492" y="376" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  409 LOCK_CONFLICT &amp; STALE_FENCE prevent collisions</text>
+  <text x="492" y="398" fill="#111827" font-family="-apple-system, Segoe UI, sans-serif" font-size="12">✓  &lt;1s Kill-Switch + Continuity Capsule + SHA-256 Trust Receipt</text>
 </svg>
