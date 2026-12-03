@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Without OSAP versus With OSAP v1.0 Comparison">
+  <rect width="960" height="440" rx="18" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Panel: Without OSAP -->
+  <rect x="24" y="24" width="444" height="392" rx="14" fill="#18121e" stroke="#7f1d1d" stroke-width="1.5"/>
+  <rect x="44" y="42" width="134" height="24" rx="12" fill="#7f1d1d"/>
+  <text x="111" y="58" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">WITHOUT OSAP</text>
+  <text x="44" y="92" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Ungoverned Multi-Agent Chaos</text>
+
+  <!-- 3 Agents Left -->
+  <rect x="44" y="114" width="122" height="52" rx="8" fill="#271b2e" stroke="#ef4444" stroke-width="1"/>
+  <text x="105" y="136" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Cloud SRE Bot</text>
+  <text x="105" y="153" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.5">Direct Contributor</text>
+
+  <rect x="184" y="114" width="122" height="52" rx="8" fill="#271b2e" stroke="#ef4444" stroke-width="1"/>
+  <text x="245" y="136" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">3rd-Party AI SRE</text>
+  <text x="245" y="153" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.5">Shared API Key</text>
+
+  <rect x="324" y="114" width="124" height="52" rx="8" fill="#271b2e" stroke="#ef4444" stroke-width="1"/>
+  <text x="386" y="136" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Internal Script</text>
+  <text x="386" y="153" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.5">Raw CLI / Shell</text>
+
+  <!-- Colliding arrows -->
+  <line x1="105" y1="166" x2="210" y2="222" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="245" y1="166" x2="245" y2="222" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="386" y1="166" x2="280" y2="222" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <rect x="120" y="222" width="250" height="56" rx="10" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="245" y="246" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="800">SPLIT-BRAIN OUTAGE</text>
+  <text x="245" y="264" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="11">Restart + Scale + Traffic Shift Collide</text>
+
+  <!-- Pain points -->
+  <text x="48" y="306" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Standing prod write credentials on every agent</text>
+  <text x="48" y="328" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  No fencing — authorized agents overwrite each other</text>
+  <text x="48" y="350" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Activity Logs show bot SPN — not the human approver</text>
+  <text x="48" y="372" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Unredacted PII egress &amp; indirect prompt injection risk</text>
+  <text x="48" y="394" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="12">✕  Agent grades its own fix — zero rollback proof</text>
+
+  <!-- Right Panel: With OSAP -->
+  <rect x="492" y="24" width="444" height="392" rx="14" fill="#0d1b2a" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="512" y="42" width="134" height="24" rx="12" fill="#0369a1"/>
+  <text x="579" y="58" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">WITH OSAP v1.0</text>
+  <text x="512" y="92" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Fenced, Zero-Direct-Write Ops</text>
+
+  <!-- 3 Agents Right -->
+  <rect x="512" y="114" width="122" height="46" rx="8" fill="#13293d" stroke="#38bdf8" stroke-width="1"/>
+  <text x="573" y="134" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Cloud SRE</text>
+  <text x="573" y="149" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="10">Read / Propose Only</text>
+
+  <rect x="652" y="114" width="122" height="46" rx="8" fill="#13293d" stroke="#38bdf8" stroke-width="1"/>
+  <text x="713" y="134" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">3rd-Party AI SRE</text>
+  <text x="713" y="149" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="10">Per-Agent OIDC/HMAC</text>
+
+  <rect x="792" y="114" width="124" height="46" rx="8" fill="#13293d" stroke="#38bdf8" stroke-width="1"/>
+  <text x="854" y="134" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Internal Agent</text>
+  <text x="854" y="149" text-anchor="middle" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="10">Zero Prod Write</text>
+
+  <!-- Converging arrows -->
+  <line x1="573" y1="160" x2="670" y2="188" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="713" y1="160" x2="713" y2="188" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="854" y1="160" x2="756" y2="188" stroke="#38bdf8" stroke-width="2"/>
+
+  <!-- Control Plane -->
+  <rect x="512" y="188" width="404" height="58" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="714" y="211" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="800">OSAP Control Plane (e.g., CaseZero)</text>
+  <text x="714" y="231" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="11">Single-Writer Lock (fence_version) · PII DLP · Injection Guard · Step-Up OBO</text>
+
+  <line x1="714" y1="246" x2="714" y2="268" stroke="#34d399" stroke-width="2"/>
+
+  <!-- Pull Runner -->
+  <rect x="512" y="268" width="404" height="46" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="1.3"/>
+  <text x="714" y="288" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">Customer-Hosted Pull Runner (0 Inbound Ports)</text>
+  <text x="714" y="304" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, sans-serif" font-size="10.5">Verifies fence_version + OBO · Captures rollback_token · Independent Verify</text>
+
+  <!-- Benefits -->
+  <text x="516" y="338" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  Zero Direct Cloud Write — Azure Policy / AWS SCP enforced</text>
+  <text x="516" y="360" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  409 LOCK_CONFLICT &amp; 409 STALE_FENCE eliminate split-brain</text>
+  <text x="516" y="382" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  &lt;1s Kill-Switch + Continuity Capsule BCDR handoff</text>
+  <text x="516" y="404" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="12">✓  Signed SHA-256 CISO Trust Receipt for every incident</text>
+</svg>
