@@ -101,6 +101,7 @@ python examples/05-multi-agent-split-brain-sandbox/run_sandbox.py
 | [`conformance`](https://github.com/supportagentprotocol/conformance) | Zero-dependency `osap-verify` CLI (`manifest`, `endpoint`, `control-plane`), adversarial tests, and reusable GitHub Action. |
 | [`python-sdk`](https://github.com/supportagentprotocol/python-sdk) | Apache-2.0 Python SDK (`OSAPClient`), drop-in kill-switch sidecar, and 60-second split-brain demo. |
 | [`typescript-sdk`](https://github.com/supportagentprotocol/typescript-sdk) | Zero-dependency TypeScript / Node.js 20+ SDK (`@supportagentprotocol/sdk`) with cross-language SHA-256 fingerprint parity. |
+| [`csharp-sdk`](https://github.com/supportagentprotocol/csharp-sdk) | Zero-dependency .NET / C# SDK (`SupportAgentProtocol.Sdk`) for Microsoft Agent Framework, Semantic Kernel, and Azure Functions. |
 | [`examples`](https://github.com/supportagentprotocol/examples) | 5 runnable samples: **Microsoft Foundry**, **LangGraph**, **AWS Bedrock**, **3rd-Party Webhook Sidecar**, and **Live Python + Node.js Sandbox**. |
 | [`cloud-policies`](https://github.com/supportagentprotocol/cloud-policies) | Ready-to-deploy **Azure Policy**, **AWS SCP**, and **GCP IAM Deny Policy** (*Zero Direct Cloud Write*) + 1-page CISO RFP Addendum. |
 
