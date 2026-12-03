@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Support Agent Protocol" width="84" />
+  <img src="../assets/logo.png" alt="Support Agent Protocol" width="84" />
 </p>
 
 <h1 align="center">Support Agent Protocol (OSAP)</h1>
