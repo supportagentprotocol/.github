@@ -110,5 +110,4 @@ python examples/05-multi-agent-split-brain-sandbox/run_sandbox.py
 ## Governance & Reference Implementation
 
 * **License:** Apache 2.0 — open RFC process across all repositories (see [CONTRIBUTING.md](https://github.com/supportagentprotocol/.github/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/supportagentprotocol/.github/blob/main/SECURITY.md)).
-* **Official Whitepaper:** [Read the CaseZero & OSAP v1.0 Whitepaper](https://casezero.io/whitepaper) ([Direct PDF](https://casezero.io/whitepaper/pdf?download=1)).
 * **Founding Maintainer & Reference Control Plane:** [**CaseZero**](https://casezero.io) ([`@casezeroio`](https://github.com/casezeroio)) — implements the full OSAP v1.0 Level 3 control plane (`GET https://casezero.io/.well-known/support-agent.json`). Independent control planes, adapters, and certified vendor conformance reports are welcome via PR.
