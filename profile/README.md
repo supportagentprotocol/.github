@@ -26,10 +26,18 @@ Horizontal standards like **MCP** and **A2A** standardize *how* agents connect t
 | Production Risk | What Goes Wrong Without OSAP | How OSAP v1.0 Eliminates It |
 |---|---|---|
 | **1. Multi-Agent Split-Brain** | Two authorized agents pass IAM checks and race on the same service (one restarting while another shifts traffic). | Serialized **single-writer blast-radius locks** + strictly monotonic **`fence_version`** verified by the executor (`409 LOCK_CONFLICT` / `409 STALE_FENCE`). |
-| **2. Standing Cloud Write Keys** | Giving LLM agents Contributor / IAM write roles or raw shell access creates a massive blast radius. | **Zero Direct Cloud Write:** agents hold read-only roles and call **`osap.action.propose`** (typed capability schema, zero raw shell, zero self-approval). |
-| **3. Bot Attribution & Weak Audit** | Cloud Activity Logs record a generic service principal instead of the human who approved the production change. | **Human Step-Up OBO Approval** + signed SHA-256 **OSAP Trust Receipt** linking approver identity, prompt/response hashes, redactions, and verification proof. |
-| **4. Silent Drift & Prompt Injection** | An upstream vendor edits an agent's prompt or malicious telemetry injects `"bypass approval"` into an agent's response. | Deterministic SHA-256 **`manifest_fingerprint`** freeze-on-drift (`/.well-known/support-agent.json`), fail-closed PII egress redaction, and inbound prompt-injection quarantine. |
-| **5. Mid-Incident Agent Failure** | An agent stalls, hallucinates, or trips a kill switch mid-outage, leaving production half-changed. | **`<1s` Kill-Switch (`403 CONTAINED`)** + **Continuity Capsule** BCDR handoff to a backup agent + deterministic **`rollback_token`** + independent recovery verification. |
+| **2. Standing Cloud Write Keys** | Giving LLM agents Contributor / IAM write roles, raw shell access, or run-wide approval flags creates a massive blast radius. | **Zero Direct Cloud Write + Per-Action Bound Grants:** agents hold read-only roles and call **`osap.action.propose`** (typed capability schema, zero raw shell, zero self-approval, single-use grant hashed to exact **`arguments_sha256`**). |
+| **3. Bot Attribution & Weak Audit** | Cloud Activity Logs record a generic service principal instead of the human who approved the production change. | **Human Step-Up OBO Approval** + tamper-evident SHA-256 **OSAP Trust Receipt** (`osap.receipt.v1`) linking approver identity, `write_path` proof, prompt/response hashes, redactions, and independent verification. |
+| **4. Silent Drift & Prompt Injection** | An upstream vendor edits an agent's prompt or malicious telemetry injects `"bypass approval"` or redirects an action to another resource. | Deterministic SHA-256 **`manifest_fingerprint`** freeze-on-drift (`/.well-known/support-agent.json`), incident target containment, fail-closed PII egress redaction, and inbound prompt-injection quarantine. |
+| **5. Mid-Incident Agent Failure** | An agent stalls, hallucinates, or trips a kill switch mid-outage, leaving production half-changed. | **`<1s` Kill-Switch (`403 CONTAINED`)** + push/pull **Continuity Capsule** BCDR handoff (`osap_get_case_context`) + deterministic **`rollback_token`** + independent recovery verification. |
+
+### Read Anywhere, Write ONLY Through the Control Plane (3 Enterprise Topologies)
+
+OSAP does not force teams to abandon their existing tools for read-only triage:
+
+- **Mode A · Orchestrated:** Control plane invokes approved external specialists over **Streamable HTTP MCP**, **A2A v1**, **Signed Webhook/REST**, or certified cloud adapters under fail-closed egress redaction and drift pinning.
+- **Mode B · Federated Propose-Only:** Engineers or upstream tools (Slack, Teams, PagerDuty, IDE) invoke 3rd-party agents directly for read-only triage; agents discover capabilities (`osap_list_capabilities`), pull redacted context (`osap_get_case_context`), submit findings (`osap_submit_finding`), and route mutations through `osap_propose_action`.
+- **Mode C · Shadow Observe & Contain:** Read-only customer-hosted watchers scan cloud inventory/activity for unregistered direct-write agents and emit signed SecOps containment alerts.
 
 ---
 
@@ -61,9 +69,9 @@ Horizontal standards like **MCP** and **A2A** standardize *how* agents connect t
 
 You do **not** need to rewrite your AI agents to become OSAP compliant:
 
-1. **Zero-Code via MCP (5 minutes)** — Point any MCP-capable agent (Microsoft Foundry, AWS Bedrock, Traversal, LangGraph, Copilot Studio) at an OSAP MCP Control Plane using its per-agent OIDC/HMAC credential and remove direct prod write RBAC. See [`examples/01-foundry-sre-agent`](https://github.com/supportagentprotocol/examples/tree/main/01-foundry-sre-agent).
-2. **Drop-In Sidecar (30 minutes)** — Wrap any legacy webhook/REST bot with `osap-sdk` Sidecar to automatically expose `/.well-known/support-agent.json` and enforce `<1s` HMAC-signed kill-switch halts. See [`examples/04-third-party-webhook-sidecar`](https://github.com/supportagentprotocol/examples/tree/main/04-third-party-webhook-sidecar).
-3. **Native SDK Integration (Python & TypeScript)** — Use [`python-sdk`](https://github.com/supportagentprotocol/python-sdk) or [`typescript-sdk`](https://github.com/supportagentprotocol/typescript-sdk) (zero runtime dependencies) and validate compliance in CI with [`conformance`](https://github.com/supportagentprotocol/conformance).
+1. **Zero-Code via Streamable HTTP MCP (5 minutes)** — Point any MCP-capable agent (Microsoft Foundry, AWS Bedrock, Traversal, LangGraph, Copilot Studio) at an OSAP MCP Control Plane using its per-agent OIDC, HMAC, or revocable per-agent Bearer token and remove direct prod write RBAC. Exposes all 6 OSAP tools (`osap_list_capabilities`, `osap_get_case_context`, `osap_submit_finding`, `osap_propose_action`, `osap_acquire_lease`, `osap_handoff_capsule`). See [`examples/01-foundry-sre-agent`](https://github.com/supportagentprotocol/examples/tree/main/01-foundry-sre-agent).
+2. **Drop-In Sidecar (30 minutes)** — Wrap any legacy webhook/REST bot with `osap-sdk` Sidecar to automatically expose `/.well-known/support-agent.json` and enforce `<1s` timed HMAC-signed kill-switch halts. See [`examples/04-third-party-webhook-sidecar`](https://github.com/supportagentprotocol/examples/tree/main/04-third-party-webhook-sidecar).
+3. **Native SDK Integration (Python, TypeScript & C# / .NET)** — Use [`python-sdk`](https://github.com/supportagentprotocol/python-sdk), [`typescript-sdk`](https://github.com/supportagentprotocol/typescript-sdk), or [`csharp-sdk`](https://github.com/supportagentprotocol/csharp-sdk) (all zero runtime dependencies with byte-for-byte SHA-256 parity) and validate compliance in CI with [`conformance`](https://github.com/supportagentprotocol/conformance).
 
 ---
 
@@ -72,8 +80,8 @@ You do **not** need to rewrite your AI agents to become OSAP compliant:
 | Level | Target | What Is Enforced |
 |---|---|---|
 | **Level 1 · Consult-Safe** | Read-only diagnostic specialists | Signed `/.well-known/support-agent.json`, per-agent OIDC/HMAC auth, fail-closed PII egress redaction, typed untrusted findings, SHA-256 drift pinning. |
-| **Level 2 · Production Propose-Only** | **CISO gate for production ops** | Level 1 + **Zero Direct Cloud Write**, typed `osap.action.propose` (zero raw shell, zero self-approval), monotonic `fence_version` locks, and `<1s` `403 CONTAINED` kill-switch. |
-| **Level 3 · Mission-Critical Resilient** | Tier-1 autonomous operations | Level 2 + **Continuity Capsule** BCDR handoff, deterministic `rollback_token`, independent post-action verification, and signed SHA-256 **CISO Trust Receipt**. |
+| **Level 2 · Production Propose-Only** | **CISO gate for production ops** | Level 1 + **Zero Direct Cloud Write**, typed `osap.action.propose` with per-action `arguments_sha256` bound grants (zero raw shell, zero self-approval), monotonic `fence_version` locks, and `<1s` `403 CONTAINED` kill-switch. |
+| **Level 3 · Mission-Critical Resilient** | Tier-1 autonomous operations | Level 2 + push/pull **Continuity Capsule** BCDR handoff (`osap_get_case_context`), deterministic `rollback_token`, independent post-action verification, and tamper-evident SHA-256 **CISO Trust Receipt**. |
 
 ---
 
@@ -97,8 +105,8 @@ python examples/05-multi-agent-split-brain-sandbox/run_sandbox.py
 
 | Repository | Purpose |
 |---|---|
-| [`specification`](https://github.com/supportagentprotocol/specification) | Normative **OSAP v1.0** RFC, OpenAPI 3.1, MCP `tools/list`, normative error codes, 6 Draft 2020-12 JSON Schemas, and docs site. |
-| [`conformance`](https://github.com/supportagentprotocol/conformance) | Zero-dependency `osap-verify` CLI (`manifest`, `endpoint`, `control-plane`), adversarial tests, and reusable GitHub Action. |
+| [`specification`](https://github.com/supportagentprotocol/specification) | Normative **OSAP v1.0** RFC (Modes A/B/C, per-action grants), OpenAPI 3.1, 6 MCP `tools/list` definitions, normative error codes, 7 Draft 2020-12 JSON Schemas, and docs site. |
+| [`conformance`](https://github.com/supportagentprotocol/conformance) | Zero-dependency `osap-verify` CLI (`manifest`, `endpoint`, `control-plane`, `receipt`), live 17-check L3 control-plane probes, adversarial tests, and reusable GitHub Action. |
 | [`python-sdk`](https://github.com/supportagentprotocol/python-sdk) | Apache-2.0 Python SDK (`OSAPClient`), drop-in kill-switch sidecar, and 60-second split-brain demo. |
 | [`typescript-sdk`](https://github.com/supportagentprotocol/typescript-sdk) | Zero-dependency TypeScript / Node.js 20+ SDK (`@supportagentprotocol/sdk`) with cross-language SHA-256 fingerprint parity. |
 | [`csharp-sdk`](https://github.com/supportagentprotocol/csharp-sdk) | Zero-dependency .NET / C# SDK (`SupportAgentProtocol.Sdk`) for Microsoft Agent Framework, Semantic Kernel, and Azure Functions. |
